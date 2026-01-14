@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Aahaar: Real Food, Real Life",
+  "description": "A health literacy app focusing on South Asian cuisine, helping users understand their daily habits through AI-powered food tracking and supportive coaching.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
